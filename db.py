@@ -84,6 +84,7 @@ def get_character_id(name):
     if name == "krag": name = "kragg"
     if name == "gooey": name = "gouie"
     if name == "gooie": name = "gouie"
+    if name == "bernette": name = "burnette"
 
     #This is done specifically for https://www.youtube.com/@SuperiorCalRivals2
     if name == "for" : name = "forsburn"
