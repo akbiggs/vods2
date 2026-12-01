@@ -26,7 +26,8 @@ CHAR_NAME_TO_ID = {
     "galvan": 15,
     "la reina": 16,
     "slade": 17,
-    "gouie": 18
+    "gouie": 18,
+    "burnette": 19
 }
 
 # STATUS VALUES

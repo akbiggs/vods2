@@ -135,3 +135,5 @@ INSERT INTO game_character (game_id, name, icon_url) VALUES (1, "La Reina", "./s
 INSERT INTO game_character (game_id, name, icon_url) VALUES (1, "Slade", "./static/characters/slade.png");
 -- Gouie = 18
 INSERT INTO game_character (game_id, name, icon_url) VALUES (1, "Gouie", "./static/characters/gouie.png");
+-- Burnette = 19
+INSERT INTO game_character (game_id, name, icon_url) VALUES (1, "Burnette", "./static/characters/burnette.png");
