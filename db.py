@@ -1265,6 +1265,14 @@ sqlite3.register_converter(
     "timestamp", lambda v: datetime.fromisoformat(v.decode().replace('Z', '+00:00'))
 )
 
+# Init the database and then ingest the Google Sheet in one command.
+@click.command('sync-db')
+@click.pass_context
+def sync_with_sheet_command(ctx):
+    """Sync vods.csv with Google Sheet"""
+    ctx.invoke(init_db_command)
+    ctx.invoke(ingest_sheet_command)
+
 def init_app(app):
     app.teardown_appcontext(close_db)
     app.cli.add_command(init_db_command)
@@ -1279,3 +1287,4 @@ def init_app(app):
     app.cli.add_command(extract_vods_v1_command)
     app.cli.add_command(pull_sheet_csv_command)
     app.cli.add_command(push_csv_sheet_command)
+    app.cli.add_command(sync_with_sheet_command)
