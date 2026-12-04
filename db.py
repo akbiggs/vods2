@@ -1269,7 +1269,7 @@ sqlite3.register_converter(
 @click.command('sync-db')
 @click.pass_context
 def sync_with_sheet_command(ctx):
-    """Sync vods.csv with Google Sheet"""
+    """Sync local database with Google Sheet"""
     ctx.invoke(init_db_command)
     ctx.invoke(ingest_sheet_command)
 
